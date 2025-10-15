@@ -1,0 +1,46 @@
+.status-badge {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+  text-align: center;
+}
+.in-progress {
+     background-color: #e6f7ff; 
+     color: #1890ff; 
+     border: 1px solid #91d5ff; 
+    }
+.complete { 
+    background-color: #f6ffed;
+ color: #52c41a;
+  border: 1px solid #b7eb8f; 
+}
+.approval-pending {
+     background-color: #fffbe6;
+      color: #faad14; border: 
+      1px solid #ffe58f; 
+    }
+.draft {
+     background-color: #fafafa;
+      color: #595959; 
+      border: 1px solid #d9d9d9; 
+    }
+.review {
+     background-color: #e6f7ff; 
+     color: #1890ff;
+      border: 1px solid #91d5ff; 
+    }
+.submitted { 
+    background-color: #f6ffed;
+     color: #52c41a; 
+     border: 1px solid #b7eb8f; 
+    }
+.created { 
+    background-color: #f9f0ff;
+     color: #722ed1; 
+     border: 1px solid #d3adf7;
+     }
+.query-raised {
+     background-color: #fff1f0; 
+     color: #f5222d; 
+     border: 1px solid #ffa39e; }

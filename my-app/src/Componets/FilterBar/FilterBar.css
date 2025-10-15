@@ -1,0 +1,29 @@
+.filter-bar-container {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border: 1px solid #e8e8e8;
+}
+
+.filter-bar {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.filter-input, .filter-select {
+  padding: 10px;
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  font-size: 14px;
+  background-color: #fff;
+}
+
+.filter-input {
+  flex-grow: 1;
+}
+
+.filter-select {
+  flex-grow: 2;
+}
